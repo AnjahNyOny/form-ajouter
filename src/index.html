@@ -1,0 +1,261 @@
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.0/css/all.min.css">
+
+<div class="barre-user-wrapper">
+			<ul class="barre-user-list clearfix">
+				<li class="barre-user-item">
+                                                                    <div class="button-wrapper">
+                        <span class="label"><svg class="svg-inline--fa fa-user barre-user-fa" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="user" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" data-fa-i2svg=""><path fill="currentColor" d="M224 256c70.7 0 128-57.31 128-128s-57.3-128-128-128C153.3 0 96 57.31 96 128S153.3 256 224 256zM274.7 304H173.3C77.61 304 0 381.6 0 477.3c0 19.14 15.52 34.67 34.66 34.67h378.7C432.5 512 448 496.5 448 477.3C448 381.6 370.4 304 274.7 304z"></path></svg><!-- <span class="fa fa-user barre-user-fa"></span> Font Awesome fontawesome.com --></span>
+                        <div><div id="personnel_avatar"><div><input type="file" id="personnel_avatar_objetFichier" name="personnel[avatar][objetFichier]"></div></div></div>
+                    </div>                 
+				</li>
+				<li class="barre-user-item max-w-100">            
+                    <span class="direction-column">
+                            <label for="personnel_civilite">Civilite</label>
+                        <div class="select-custom max-w-100">
+                                                <div class="select-custom"><select id="personnel_civilite" name="personnel[civilite]"><option value="">Civilité</option><option value="1">Monsieur</option><option value="2">Madame</option><option value="3">Autre</option></select></div>
+    
+                        </div>
+                    </span>
+                </li>
+                <li class="barre-user-item mt-15">
+                    <span class="direction-column">
+                      <div class="input-box">
+                         <input type="text" id="personnel_nom" name="personnel[nom]">
+                         <label for="personnel_nom">Nom</label>
+                      </div>
+                    </span>
+                </li>
+                <li class="barre-user-item mt-15">
+                    <span class="direction-column">
+                       <div class="input-box">
+                        <input type="text" id="personnel_prenom" name="personnel[prenom]">
+                        <label for="personnel_prenom">Prénom</label>
+                      </div>
+                    </span>
+                </li>
+                <li class="barre-user-item mt-15">
+                    <span class="direction-column">
+                      <div class="input-box">
+                        <input type="text" id="personnel_numSecu" name="personnel[numSecu]">
+                        <label for="personnel_numSecu">N° de Sécurité sociale</label>
+                      </div>
+                    </span>
+                </li>
+                <li class="barre-user-item mt-15">
+                    <span class="direction-column">
+                      <div class="input-box">
+                        <input type="text" id="personnel_numCarteSejour" name="personnel[numCarteSejour]">
+                        <label for="personnel_numCarteSejour">N° de carte de séjour</label>
+                      </div>
+                    </span>
+                </li>
+                <li class="barre-user-item mt-15">
+                    <span class="direction-column">
+                      <div class="input-box">
+                        <input type="text" id="personnel_validiteCarteSejour" onfocus="(this.type='date')" name="personnel[validiteCarteSejour]" class="date js-datepicker">
+                        <label for="personnel_validiteCarteSejour">Validité carte séjour</label>
+                      </div>
+                    </span>
+                </li>
+			</ul>
+		</div>
+
+<div class="tabs">
+    <div class="tabs-nav">
+       <div id="tabs-nav-item-informations-generale" class="tabs-nav-item active">
+         Informations générales 
+      </div>
+      <div id="tabs-nav-item-informations-generale" class="tabs-nav-item">
+         Informations complémentaires
+      </div>
+    </div>
+</div>
+
+<div class="d-flex form-ajouter">
+                                <fieldset class="w-40">
+                                    <div class="form-item header-form-item title-coordonnees"> 
+                                       <i class="fa-regular fa-paperclip"></i> COORDONNÉES
+                                      
+                                    </div>
+                                    <div class="content-form-item">
+                                        <div class="d-flex justify-content-between">
+                                            <div class="form-item w-90">
+                                            <input type="email" id="personnel_email" name="personnel[email]" placeholder="Email">
+                                            </div>
+                                            <div class="form-item w-90">
+                                            <input type="text" id="personnel_matricule" name="personnel[matricule]" placeholder="Matricule">
+                                            </div>                                            
+                                        </div>
+                                        <div class="d-flex justify-content-between">
+                                            <div class="form-item w-100">
+                                            <input type="text" id="personnel_telFixe" name="personnel[telFixe]" placeholder="Téléphone fixe">
+                                            </div>
+                                            <div class="form-item w-100">
+                                            <input type="text" id="personnel_telPortable" name="personnel[telPortable]" placeholder="Téléphone portable">
+                                            </div>                                            
+                                        </div>
+                                        <br>
+                                        <hr style="
+">
+                                        <br>
+                                        <h2 class="block-title title-form">Adresse</h2>
+                                        <div class="form-item">
+                                            <input type="text" id="personnel_adresse" name="personnel[adresse]" placeholder="Adresse" class="w-100">
+                                        </div>
+                                        <div class="form-item">
+                                            <input type="text" id="personnel_complementAdresse" name="personnel[complementAdresse]" placeholder="Complément d&rsquo;adresse" class="w-100">
+                                        </div>
+                                        <div class="d-flex justify-content-between">
+                                            <div class="form-item w-30">
+                                                <input type="text" id="personnel_codePostal" name="personnel[codePostal]" placeholder="Code postal" class="w-100">
+                                            </div>
+                                            <div class="form-item w-65">
+                                                <input type="text" id="personnel_ville" name="personnel[ville]" placeholder="Ville" class="w-100">
+                                            </div>
+                                        </div>
+                                    </div>
+                                </fieldset>
+                                <fieldset class="w-40">
+                                    <div class="form-item title-espace header-form-item d-flex justify-content-between"> 
+                                      <span><i class="fa-regular fa-users"></i> ACCES ESPACE PERSONNEL </span>
+                                      <div class="d-flex" style="align-items:center;">
+                                            <input type="checkbox" id="personnel_isActive" name="personnel[isActive]" class="checkbox-custom" value="1" checked="checked">                                  
+                                            <label for="personnel_isActive">Actif</label>                                  
+                                        </div>
+                                        
+                                    </div>
+                                    <div class="content-form-item">
+                                        <div class="form-item d-flex">
+                                            <input type="text" id="personnel_username" name="personnel[username]" required="required" placeholder="Login">
+                                          
+                                        </div>
+                                        <div class="d-flex justify-content-between">
+                                            <div class="form-item w-100">
+                                            <input type="password" id="personnel_password_first" name="personnel[password][first]" required="required" placeholder="Mot de passe">
+                                            </div>
+                                            <div class="form-item w-100">
+                                            <input type="password" id="personnel_password_second" name="personnel[password][second]" required="required" placeholder="Confirmation du mot de passe">
+                                            </div>                                            
+                                        </div>
+                                        <div class="d-flex justify-content-between">
+                                            
+                                            <div class="form-item w-90">
+                                                <div class="select-custom">
+                                                    <select id="personnel_roles" name="roles">
+                                                        <option value="">Sélectionner une fonction</option>
+                                                                                                                    <option value="1">Super Admin</option>
+                                                                                                                    <option value="2">Admin</option>
+                                                                                                                    <option value="3">Utilisateur</option>
+                                                                                                                    <option value="5">Manager</option>
+                                                                                                            </select>
+                                                </div>
+                                            </div>                                            
+                                                                                                                                     <div class="form-item w-90"><div class="select-custom"><select id="personnel_manager" name="personnel[manager]"><option value="">Sélectionner un manager</option><option value="4">NomManager3 prenomManager3</option><option value="3">personnelnom2 personnelprenom2</option><option value="5">personnelnom4 personnelprenom4</option></select></div></div>
+                                        </div>
+                                        <div class="d-flex justify-content-between">
+                                            <div class="form-item w-90">
+                                                                                
+    
+                                            </div>
+                                            <div class="form-item w-90">
+                                                                                            </div>                                            
+                                        </div>
+                                    </div>
+                                    <div class="form-item header-form-item title-contact"> 
+                                       <i class="fa-regular fa-address-card"></i> CONTACTS D'URGENCE 
+                                      
+                                    </div>
+                                    <div class="content-form-item">
+                                                                                    <h2 class="block-title title-form">Contact 1</h2>
+                                            <div class="d-flex justify-content-between w-95">
+                                                <div class="form-item w-20 mx-2">
+                                                    <input type="text" id="personnel_contacts_0_nom" name="personnel[contacts][0][nom]" placeholder="Nom">                                                     
+                                                </div>
+                                                <div class="form-item w-20 mx-2">
+                                                    <input type="text" id="personnel_contacts_0_prenom" name="personnel[contacts][0][prenom]" placeholder="Prénom">                                                     
+                                                </div>
+                                                <div class="form-item w-20 mx-2">
+                                                    <input type="text" id="personnel_contacts_0_lienParente" name="personnel[contacts][0][lienParente]" placeholder="Lien de parenté">                                                     
+                                                </div>
+                                                <div class="form-item w-20 mx-2">
+                                                    <input type="text" id="personnel_contacts_0_telUn" name="personnel[contacts][0][telUn]" class="phone" placeholder="Tél fixe">                                                     
+                                                </div>
+                                                <div class="form-item w-20 mx-2">
+                                                    <input type="text" id="personnel_contacts_0_telDeux" name="personnel[contacts][0][telDeux]" class="phone" placeholder="Tél portable">                                                     
+                                                </div>
+                                            </div>
+                                            <br>
+                                                                                    <h2 class="block-title title-form">Contact 2</h2>
+                                            <div class="d-flex justify-content-between w-95">
+                                                <div class="form-item w-20 mx-2">
+                                                    <input type="text" id="personnel_contacts_1_nom" name="personnel[contacts][1][nom]" placeholder="Nom">                                                     
+                                                </div>
+                                                <div class="form-item w-20 mx-2">
+                                                    <input type="text" id="personnel_contacts_1_prenom" name="personnel[contacts][1][prenom]" placeholder="Prénom">                                                     
+                                                </div>
+                                                <div class="form-item w-20 mx-2">
+                                                    <input type="text" id="personnel_contacts_1_lienParente" name="personnel[contacts][1][lienParente]" placeholder="Lien de parenté">                                                     
+                                                </div>
+                                                <div class="form-item w-20 mx-2">
+                                                    <input type="text" id="personnel_contacts_1_telUn" name="personnel[contacts][1][telUn]" class="phone" placeholder="Tél fixe">                                                     
+                                                </div>
+                                                <div class="form-item w-20 mx-2">
+                                                    <input type="text" id="personnel_contacts_1_telDeux" name="personnel[contacts][1][telDeux]" class="phone" placeholder="Tél portable">                                                     
+                                                </div>
+                                            </div>
+                                            <br>
+                                         
+                                    </div>
+<br>
+                                         
+                                    </div>                                 
+                                </fieldset>
+                            </div>
+
+
+
+<div style="margin-top: 30px;">
+  <table >
+    <thead class="table-en-tete">
+      <tr>
+        <th style="display: flex; justify-content: space-between; margin-right: 10px;"><span><i class="fa-regular fa-address-card"></i> User</span> <i class="fa-regular fa-sort" style="font-family: fontawesome;"></i></th>
+        <th>Username</i></th>
+        <th>Email</th>
+        <th>Fonction</th>
+        <th></th>
+      </tr>
+    </thead>
+    <tbody class="table-content">
+      <tr>
+        <td class="d-flex"><img src="data:image/png;base64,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"/><div class="d-flex" style="flex-direction: column; justify-content: center;"><span>Nom</span> <span>Prénom</span></div></td>
+        <td>Login</td>
+        <td>mail@test.fr</td>
+        <td>Employé</td>
+        <td class="text-center"><i class="fa-regular fa-user"></i><i class="fa-regular fa-circle-xmark"></i></td>
+      </tr>
+      <tr>
+        <td class="d-flex"><img src="data:image/png;base64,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" /><div class="d-flex" style="flex-direction: column; justify-content: center;"><span>Nom</span> <span>Prénom</span></div></td>
+        <td>Login</td>
+        <td>mail@test.fr</td>
+        <td>Employé</td>
+        <td class="text-center"><i class="fa-regular fa-user"></i><i class="fa-regular fa-circle-xmark"></i></td>
+      </tr>
+      <tr>
+        <td class="d-flex"><img src="data:image/png;base64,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"/><div class="d-flex" style="flex-direction: column; justify-content: center;"><span>Nom</span> <span>Prénom</span></div></td>
+        <td>Login</td>
+        <td>mail@test.fr</td>
+        <td>Employé</td>
+        <td class="text-center"><i class="fa-regular fa-user"></i><i class="fa-regular fa-circle-xmark"></i></td>
+      </tr>
+      <tr>
+        <td class="d-flex"><img src="data:image/png;base64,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"/><div class="d-flex" style="flex-direction: column; justify-content: center;"><span>Nom</span> <span>Prénom</span></div></td>
+        <td>Login</td>
+        <td>mail@test.fr</td>
+        <td>Employé</td>
+        <td class="text-center"><i class="fa-regular fa-user"></i><i class="fa-regular fa-circle-xmark"></i></td>
+      </tr>
+    </tbody>
+  </table>
+
+
+</div>
